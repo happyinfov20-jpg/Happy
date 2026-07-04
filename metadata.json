@@ -1,0 +1,6 @@
+{
+  "name": "BigBajar",
+  "description": "Loads bigbajar.vercel.app in a polished full-screen native Android WebView wrapper with support for file uploads, downloads, runtime camera/microphone/location permissions, custom dark mode, custom splash screen, and offline handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
